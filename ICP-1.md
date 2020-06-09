@@ -37,6 +37,7 @@ hadoop fs -tail icp1/shakespeare.txt
 ## Create a new text file and load it into hdfs and try to append all three datasets using below commands
 
 hadoop fs -getmerge icp1/* icp1/finalfile
+
 hadoop fs -put icp1/finalfile icp1/ 
 
 ![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/ICP_1/Documentation/All%20files.png)
