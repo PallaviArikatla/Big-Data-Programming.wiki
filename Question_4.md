@@ -1,3 +1,0 @@
-## IDEA OF THE PROJECT.
-
-H
