@@ -58,10 +58,12 @@
 ### 12. Apply Stateful Queries.
 * This code is to find the motif by carrying state along the path.
 
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/ICP_12/Documentation/15.PNG)
 
 ### 13. Subgraphs with a condition.
 * This is the code to retrieve all the data which has trip duration greater than 600.
 
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/ICP_12/Documentation/16.PNG)
 
 ### BONUS QUESTION: 
 ### 1. Vertex degree.
@@ -80,7 +82,7 @@
 
 ### 4. Save graphs generated to a file.
 
-
+![](https://github.com/PallaviArikatla/Big-Data-Programming/blob/master/ICP_12/Documentation/17.png)
 
 
 
